@@ -1,0 +1,1229 @@
+/* Reset and Base Styles */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  line-height: 1.6;
+  color: #333;
+  background-color: #fff;
+}
+
+.container {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 0 1rem;
+}
+
+/* Header Styles */
+.header-top {
+  background-color: #374151;
+  color: white;
+}
+
+.header-content {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  padding: 0.75rem 0;
+}
+
+.logo-section {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.75rem;
+}
+
+.logo-uvg {
+  font-size: 1.875rem;
+  font-weight: bold;
+}
+
+.logo-subtitle {
+  font-size: 0.75rem;
+}
+
+.subtitle-line {
+  font-weight: 600;
+}
+
+.nav-menu {
+  display: flex;
+  justify-content: center;
+}
+
+.nav-buttons {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0;
+  font-size: 0.75rem;
+}
+
+.nav-btn {
+  background: transparent;
+  color: white;
+  border: none;
+  padding: 0.25rem;
+  font-weight: normal;
+  border-right: 1px solid #4b5563;
+  cursor: pointer;
+  transition: background-color 0.2s;
+}
+
+.nav-btn:hover {
+  background-color: #4b5563;
+}
+
+.nav-btn:last-child {
+  border-right: none;
+}
+
+.header-second-row {
+  border-top: 1px solid #4b5563;
+}
+
+.search-actions {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  padding: 0.5rem 0;
+  align-items: center;
+}
+
+.search-section {
+  display: flex;
+  align-items: center;
+  gap: 0.25rem;
+}
+
+.search-box {
+  display: flex;
+  align-items: center;
+  background: white;
+  border-radius: 0.25rem;
+  padding: 0.25rem 0.5rem;
+}
+
+.search-input {
+  font-size: 0.75rem;
+  color: #6b7280;
+  background: transparent;
+  border: none;
+  outline: none;
+  width: 5rem;
+}
+
+.google-text {
+  font-size: 0.75rem;
+  color: #6b7280;
+  font-weight: bold;
+  margin-left: 0.25rem;
+}
+
+.search-btn {
+  background-color: #16a34a;
+  color: white;
+  border: none;
+  padding: 0.25rem 0.5rem;
+  border-radius: 0.25rem;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.search-btn:hover {
+  background-color: #15803d;
+}
+
+.search-icon {
+  width: 0.75rem;
+  height: 0.75rem;
+}
+
+.action-buttons {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.5rem;
+  font-size: 0.75rem;
+  font-weight: bold;
+}
+
+.action-text {
+  color: white;
+}
+
+.highlight {
+  color: #4ade80;
+}
+
+/* Dropdown Styles */
+.dropdown-menu {
+  display: none;
+  width: 100%;
+  background-color: #374151;
+  color: white;
+  border-top: 1px solid #4b5563;
+  position: relative;
+  z-index: 40;
+}
+
+.dropdown-menu.active {
+  display: block;
+}
+
+.dropdown-content {
+  padding: 1rem;
+  position: relative;
+}
+
+.close-btn {
+  position: absolute;
+  top: 1rem;
+  right: 1rem;
+  background: none;
+  border: none;
+  color: white;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-size: 0.875rem;
+}
+
+.close-btn:hover {
+  color: #d1d5db;
+}
+
+.close-x {
+  font-size: 1.125rem;
+}
+
+.dropdown-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1.5rem;
+  margin-top: 2rem;
+}
+
+.dropdown-grid-four {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 2rem;
+  margin-top: 2rem;
+}
+
+.dropdown-column {
+  margin-bottom: 1rem;
+}
+
+.dropdown-title {
+  font-weight: bold;
+  color: white;
+  margin-bottom: 1rem;
+  font-size: 0.875rem;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+.dropdown-links {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.dropdown-link {
+  color: #d1d5db;
+  text-decoration: none;
+  font-size: 0.75rem;
+  transition: color 0.2s;
+}
+
+.dropdown-link:hover {
+  color: white;
+  text-decoration: underline;
+}
+
+/* Main Navigation */
+.main-nav {
+  background-color: #15803d;
+  color: white;
+}
+
+.main-nav-content {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  padding: 0.75rem 0;
+  align-items: center;
+}
+
+.nav-links {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 1rem;
+  font-size: 0.875rem;
+  font-weight: bold;
+}
+
+.nav-link {
+  color: white;
+  text-decoration: none;
+  white-space: nowrap;
+  transition: color 0.2s;
+}
+
+.nav-link:hover {
+  color: #bbf7d0;
+}
+
+.social-icons {
+  display: flex;
+  gap: 0.5rem;
+}
+
+.social-icon {
+  width: 1.5rem;
+  height: 1.5rem;
+  background: white;
+  color: #15803d;
+  border-radius: 0.25rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 0.75rem;
+  font-weight: bold;
+}
+
+/* Service Banner */
+.service-banner {
+  background: white;
+  border-bottom: 1px solid #e5e7eb;
+}
+
+.banner-content {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  padding: 0.75rem 0;
+  align-items: center;
+}
+
+.banner-left {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.angled-section {
+  position: relative;
+  flex-shrink: 0;
+}
+
+.angled-bg {
+  background-color: #15803d;
+  height: 2.5rem;
+  width: 3rem;
+  clip-path: polygon(0 0, 85% 0, 100% 100%, 0 100%);
+}
+
+.angled-text {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  padding-left: 0.25rem;
+  color: white;
+  font-weight: bold;
+  font-size: 0.875rem;
+}
+
+.university-text {
+  color: #374151;
+  font-size: 0.75rem;
+  line-height: 1.2;
+  flex-shrink: 0;
+}
+
+.uni-line {
+  font-weight: 600;
+}
+
+.separator {
+  width: 1px;
+  height: 1.5rem;
+  background-color: #d1d5db;
+  flex-shrink: 0;
+}
+
+.service-branding {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  flex-shrink: 0;
+}
+
+.service-logo {
+  background-color: black;
+  color: white;
+  padding: 0.5rem 0.75rem;
+  font-weight: bold;
+  font-size: 1.125rem;
+}
+
+.service-text {
+  color: black;
+  font-weight: bold;
+  font-size: 1.125rem;
+}
+
+.banner-image {
+  width: 100%;
+  max-width: 16rem;
+  height: 2.5rem;
+  background-color: #e5e7eb;
+  border-radius: 0.25rem;
+  overflow: hidden;
+  flex-shrink: 0;
+}
+
+.banner-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* Hero Section */
+.hero-section {
+  position: relative;
+  background-color: black;
+  color: white;
+  overflow: hidden;
+}
+
+.hero-bg {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+}
+
+.hero-bg img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  opacity: 0.6;
+}
+
+.hero-content {
+  position: relative;
+  z-index: 10;
+  padding: 3rem 0;
+}
+
+.hero-text {
+  flex: 1;
+}
+
+.hero-header {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1rem;
+  margin-bottom: 1.5rem;
+}
+
+.hero-icon {
+  width: 1.5rem;
+  height: 1.5rem;
+  background-color: #22c55e;
+  border-radius: 0.25rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  font-size: 1.125rem;
+}
+
+.hero-title {
+  font-size: 2rem;
+  font-weight: bold;
+  line-height: 1.2;
+  text-align: center;
+}
+
+.hero-highlight {
+  color: #4ade80;
+}
+
+.hero-date {
+  text-align: center;
+}
+
+.date-day {
+  font-size: 1.5rem;
+  font-weight: bold;
+  margin-bottom: 0.5rem;
+}
+
+.date-number {
+  font-size: 2rem;
+  font-weight: bold;
+  color: #4ade80;
+  margin-bottom: 1rem;
+}
+
+.date-details {
+  font-size: 1rem;
+}
+
+.event-info {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  background-color: #16a34a;
+  padding: 0.5rem 0;
+}
+
+.event-details {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.5rem;
+  color: white;
+  font-size: 0.875rem;
+}
+
+.event-item {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.event-icon {
+  font-size: 1.125rem;
+}
+
+/* UVG Today Section */
+.uvg-today {
+  padding: 2rem 0;
+  background-color: white;
+}
+
+.uvg-today-content {
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+}
+
+.main-content {
+  flex: 1;
+}
+
+.section-header {
+  margin-bottom: 2rem;
+  text-align: center;
+}
+
+.section-title {
+  font-size: 1.25rem;
+  font-weight: bold;
+  color: #16a34a;
+  margin-bottom: 1.5rem;
+}
+
+.news-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1rem;
+}
+
+.news-card {
+  background: white;
+  border-radius: 0.5rem;
+  overflow: hidden;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+}
+
+.news-image {
+  aspect-ratio: 16 / 9;
+  background-color: #e5e7eb;
+}
+
+.news-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.news-content {
+  padding: 0.75rem;
+}
+
+.news-title {
+  font-weight: bold;
+  font-size: 0.75rem;
+  margin-bottom: 0.5rem;
+  color: #2563eb;
+}
+
+.news-text {
+  font-size: 0.75rem;
+  color: #6b7280;
+}
+
+.sidebar {
+  width: 100%;
+}
+
+.sidebar-content {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.sidebar-title {
+  font-weight: bold;
+  color: #374151;
+  font-size: 0.875rem;
+  border-bottom: 1px solid #e5e7eb;
+  padding-bottom: 0.5rem;
+}
+
+.sidebar-section {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.sidebar-subtitle {
+  font-weight: bold;
+  font-size: 0.875rem;
+  color: #374151;
+  margin-bottom: 0.25rem;
+}
+
+.sidebar-link {
+  color: #2563eb;
+  text-decoration: underline;
+  font-size: 0.75rem;
+}
+
+.sidebar-link:hover {
+  color: #1d4ed8;
+}
+
+.sidebar-subsection {
+  margin-left: 1rem;
+}
+
+.sidebar-subsubtitle {
+  font-weight: bold;
+  font-size: 0.75rem;
+  color: #4b5563;
+  margin-bottom: 0.25rem;
+}
+
+.sidebar-text {
+  font-size: 0.75rem;
+  color: #6b7280;
+  line-height: 1.5;
+}
+
+/* News Section */
+.news-section {
+  padding: 2rem 0;
+  background-color: #f9fafb;
+}
+
+.section-title-large {
+  font-size: 1.5rem;
+  font-weight: bold;
+  color: #374151;
+  margin-bottom: 1rem;
+}
+
+.title-underline {
+  width: 6rem;
+  height: 0.25rem;
+  background-color: #22c55e;
+  margin: 0 auto;
+}
+
+.news-grid-large {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1rem;
+  margin-bottom: 1rem;
+}
+
+.news-title-caps {
+  font-weight: bold;
+  font-size: 0.75rem;
+  margin-bottom: 0.5rem;
+  text-transform: uppercase;
+}
+
+/* Graduate Program Ad */
+.graduate-ad {
+  padding: 1rem 0;
+  background-color: black;
+}
+
+.grad-card {
+  background: linear-gradient(to right, #9333ea, #dc2626);
+  border-radius: 0.5rem;
+  padding: 1rem;
+  color: white;
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  align-items: center;
+}
+
+.grad-content {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1rem;
+}
+
+.grad-image {
+  width: 5rem;
+  height: 5rem;
+  border-radius: 0.5rem;
+}
+
+.grad-text {
+  text-align: center;
+}
+
+.grad-subtitle {
+  font-size: 0.75rem;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+.grad-title {
+  font-size: 1.25rem;
+  font-weight: bold;
+}
+
+.grad-actions {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.grad-btn {
+  background-color: #dc2626;
+  color: white;
+  border: none;
+  padding: 0.5rem 1rem;
+  border-radius: 0.25rem;
+  font-size: 0.875rem;
+  cursor: pointer;
+}
+
+.grad-btn:hover {
+  background-color: #b91c1c;
+}
+
+.grad-brand {
+  font-size: 0.75rem;
+}
+
+/* Admissions Section */
+.admissions-section {
+  padding: 2rem 0;
+  background-color: white;
+}
+
+.admissions-content {
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+  align-items: center;
+}
+
+.admissions-steps {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.step {
+  display: flex;
+  align-items: flex-start;
+  gap: 1rem;
+}
+
+.step-number {
+  width: 2rem;
+  height: 2rem;
+  border-radius: 0.25rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  font-weight: bold;
+  font-size: 0.875rem;
+  flex-shrink: 0;
+}
+
+.step-number.orange {
+  background-color: #f97316;
+}
+
+.step-number.yellow {
+  background-color: #eab308;
+}
+
+.step-number.blue {
+  background-color: #3b82f6;
+}
+
+.step-number.red {
+  background-color: #ef4444;
+}
+
+.step-content {
+  flex: 1;
+}
+
+.step-title {
+  font-weight: bold;
+  font-size: 1rem;
+  margin-bottom: 0.5rem;
+}
+
+.step-list {
+  font-size: 0.875rem;
+  color: #6b7280;
+  list-style: none;
+  padding: 0;
+}
+
+.step-list li {
+  margin-bottom: 0.25rem;
+}
+
+.step-text {
+  font-size: 0.875rem;
+  color: #6b7280;
+}
+
+.admissions-image {
+  aspect-ratio: 16 / 9;
+  background-color: #e5e7eb;
+  border-radius: 0.5rem;
+  overflow: hidden;
+  width: 100%;
+  max-width: 37.5rem;
+}
+
+.admissions-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* Call to Action Section */
+.cta-section {
+  padding: 2rem 0;
+  background: linear-gradient(to right, #16a34a, #2563eb);
+  color: white;
+  text-align: center;
+}
+
+.cta-title {
+  font-size: 1.5rem;
+  font-weight: bold;
+  margin-bottom: 1.5rem;
+}
+
+.cta-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1rem;
+}
+
+.cta-card {
+  background-color: rgba(255, 255, 255, 0.1);
+  border-radius: 0.5rem;
+  padding: 1rem;
+}
+
+.cta-card-title {
+  font-size: 1.125rem;
+  font-weight: bold;
+  margin-bottom: 1rem;
+}
+
+.cta-card-text {
+  font-size: 0.875rem;
+}
+
+/* Footer */
+.footer {
+  background-color: #374151;
+  color: white;
+  padding: 2rem 0;
+}
+
+.footer-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1.5rem;
+}
+
+.footer-column {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.footer-logo {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.footer-logo-icon {
+  width: 2rem;
+  height: 2rem;
+  background-color: #16a34a;
+  border-radius: 0.25rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  font-weight: bold;
+  font-size: 0.875rem;
+}
+
+.footer-logo-text {
+  font-size: 0.75rem;
+}
+
+.footer-logo-line {
+  font-weight: 600;
+}
+
+.footer-title {
+  font-weight: bold;
+  margin-bottom: 1rem;
+}
+
+.footer-links {
+  list-style: none;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.footer-link {
+  color: white;
+  text-decoration: none;
+  font-size: 0.875rem;
+  transition: color 0.2s;
+}
+
+.footer-link:hover {
+  color: #4ade80;
+}
+
+.footer-contact {
+  list-style: none;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  font-size: 0.875rem;
+}
+
+/* Responsive Design */
+@media (min-width: 768px) {
+  .header-content {
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+  }
+
+  .logo-section {
+    justify-content: flex-start;
+  }
+
+  .nav-menu {
+    justify-content: flex-end;
+  }
+
+  .search-actions {
+    flex-direction: row;
+    justify-content: flex-end;
+    align-items: center;
+  }
+
+  .action-buttons {
+    flex-direction: row;
+    gap: 1rem;
+    margin-left: 1rem;
+  }
+
+  .dropdown-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+
+  .dropdown-grid-four {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .main-nav-content {
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+  }
+
+  .nav-links {
+    justify-content: flex-start;
+  }
+
+  .banner-content {
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+  }
+
+  .banner-left {
+    gap: 1rem;
+  }
+
+  .angled-bg {
+    height: 3rem;
+    width: 4rem;
+  }
+
+  .angled-text {
+    font-size: 1rem;
+    padding-left: 0.5rem;
+  }
+
+  .university-text {
+    font-size: 0.875rem;
+  }
+
+  .separator {
+    height: 2rem;
+    margin: 0 1.5rem;
+  }
+
+  .banner-image {
+    width: 16rem;
+    height: 4rem;
+  }
+
+  .hero-content {
+    padding: 6rem 0;
+  }
+
+  .hero-header {
+    flex-direction: row;
+    align-items: flex-start;
+  }
+
+  .hero-icon {
+    width: 2rem;
+    height: 2rem;
+    font-size: 1.25rem;
+  }
+
+  .hero-title {
+    font-size: 3rem;
+    text-align: left;
+  }
+
+  .hero-date {
+    text-align: right;
+  }
+
+  .date-day {
+    font-size: 2rem;
+  }
+
+  .date-number {
+    font-size: 3rem;
+  }
+
+  .date-details {
+    font-size: 1.25rem;
+  }
+
+  .event-details {
+    flex-direction: row;
+    gap: 2rem;
+    font-size: 1rem;
+  }
+
+  .uvg-today {
+    padding: 4rem 0;
+  }
+
+  .uvg-today-content {
+    flex-direction: row;
+    gap: 3rem;
+  }
+
+  .sidebar {
+    width: 20rem;
+  }
+
+  .news-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 2rem;
+  }
+
+  .news-section {
+    padding: 4rem 0;
+  }
+
+  .section-title-large {
+    font-size: 1.875rem;
+  }
+
+  .news-grid-large {
+    grid-template-columns: repeat(3, 1fr);
+    gap: 2rem;
+  }
+
+  .grad-card {
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    padding: 2rem;
+  }
+
+  .grad-content {
+    flex-direction: row;
+    align-items: flex-start;
+  }
+
+  .grad-actions {
+    flex-direction: row;
+    align-items: center;
+    gap: 1rem;
+  }
+
+  .admissions-section {
+    padding: 4rem 0;
+  }
+
+  .admissions-content {
+    flex-direction: row;
+    gap: 3rem;
+    align-items: flex-start;
+  }
+
+  .admissions-steps {
+    gap: 2rem;
+  }
+
+  .admissions-image {
+    flex: 1;
+  }
+
+  .cta-section {
+    padding: 4rem 0;
+  }
+
+  .cta-title {
+    font-size: 2.25rem;
+    margin-bottom: 2rem;
+  }
+
+  .cta-grid {
+    grid-template-columns: repeat(3, 1fr);
+    gap: 2rem;
+  }
+
+  .cta-card {
+    padding: 1.5rem;
+  }
+
+  .footer {
+    padding: 3rem 0;
+  }
+
+  .footer-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 2rem;
+  }
+}
+
+@media (min-width: 1024px) {
+  .logo-uvg {
+    font-size: 2.25rem;
+  }
+
+  .logo-subtitle {
+    font-size: 0.875rem;
+  }
+
+  .search-input {
+    width: 7rem;
+  }
+
+  .dropdown-grid-four {
+    grid-template-columns: repeat(4, 1fr);
+  }
+
+  .hero-title {
+    font-size: 3.75rem;
+  }
+
+  .section-title {
+    font-size: 1.5rem;
+  }
+
+  .news-title {
+    font-size: 0.875rem;
+  }
+
+  .news-text {
+    font-size: 0.875rem;
+  }
+
+  .section-title-large {
+    font-size: 2.25rem;
+  }
+
+  .grad-title {
+    font-size: 1.875rem;
+  }
+
+  .step-title {
+    font-size: 1.125rem;
+  }
+
+  .cta-title {
+    font-size: 2.5rem;
+  }
+
+  .footer-grid {
+    grid-template-columns: repeat(4, 1fr);
+  }
+}

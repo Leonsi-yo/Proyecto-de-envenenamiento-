@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Acceso Exitoso - UVG</title>
+    <link rel="stylesheet" href="../auth-styles.css">
+</head>
+<body>
+    <div class="auth-container">
+
+        <div class="auth-content">
+            <div class="auth-card">
+                <div class="auth-header">
+                    <img src="../public/uvg-logo.png" alt="UVG - Universidad del Valle de Guatemala" class="auth-logo">
+                </div>
+
+                <div class="success-content">
+                    <div class="success-icon">✓</div>
+                    <h1 class="success-title">¡Acceso Exitoso!</h1>
+                    <p class="success-message" id="welcomeMessage">Bienvenido a UVG</p>
+                    
+                    <div class="user-info">
+                        <div class="info-item">
+                            <span class="info-label">Usuario:</span>
+                            <span class="info-value" id="userEmail">-</span>
+                        </div>
+                        <div class="info-item">
+                            <span class="info-label">Rol:</span>
+                            <span class="info-value" id="userRole">-</span>
+                        </div>
+                        <div class="info-item" id="serviceInfo" style="display: none;">
+                            <span class="info-label">Servicio:</span>
+                            <span class="info-value" id="serviceName">-</span>
+                        </div>
+                    </div>
+
+                    <div class="success-actions">
+                        <button class="btn btn-primary" onclick="continueToService()">
+                            Continuar
+                        </button>
+                        <button class="btn btn-secondary" onclick="goHome()">
+                            Volver al Inicio
+                        </button>
+                    </div>
+                </div>
+
+                <div class="auth-help">
+                    <h3 class="help-title">Próximos pasos</h3>
+                    <div class="help-content">
+                        <p>
+                            Su sesión ha sido iniciada correctamente. Será redirigido al servicio solicitado 
+                            o puede navegar manualmente usando los enlaces disponibles.
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="auth-footer">
+                <div class="footer-content">
+                    <span>Sesión segura</span>
+                    <span>
+                        Su sesión está protegida. Recuerde cerrar sesión al finalizar para mantener 
+                        la seguridad de su cuenta.
+                    </span>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="../auth-script.js"></script>
+    <script>
+        // Get parameters from URL
+        const email = getUrlParameter('email') || '';
+        const name = getUrlParameter('name') || '';
+        const role = getUrlParameter('role') || 'student';
+        const service = getUrlParameter('service') || '';
+        
+        // Role translations
+        const roleTranslations = {
+            'student': 'Estudiante',
+            'colaborador': 'Colaborador',
+            'staff': 'Personal',
+            'admin': 'Administrador'
+        };
+        
+        // Service titles
+        const serviceTitles = {
+            'email': 'Correo UVG',
+            'biblioteca': 'Bibliotecas UVG',
+            'soporte': 'Service Now',
+            'becas': 'Becas y Ayudas Financieras',
+            'portal': 'Portal Electrónico',
+            'actualidad': 'Actualidad UVG',
+            'trabaja': 'Trabaja en UVG',
+            'valores': 'Valores UVG',
+            'reglamentos': 'Reglamentos',
+            'uvg-te-espera': 'UVG te Espera'
+        };
+        
+        // Update page content
+        document.addEventListener('DOMContentLoaded', function() {
+            // Update welcome message
+            const welcomeMsg = name ? `¡Bienvenido, ${name}!` : '¡Bienvenido a UVG!';
+            document.getElementById('welcomeMessage').textContent = welcomeMsg;
+            
+            // Update user info
+            document.getElementById('userEmail').textContent = email || 'No disponible';
+            document.getElementById('userRole').textContent = roleTranslations[role] || role;
+            
+            // Show service info if available
+            if (service && serviceTitles[service]) {
+                document.getElementById('serviceInfo').style.display = 'flex';
+                document.getElementById('serviceName').textContent = serviceTitles[service];
+            }
+            
+            // Auto-redirect after 5 seconds
+            setTimeout(() => {
+                continueToService();
+            }, 5000);
+        });
+        
+        // Continue to service function
+        function continueToService() {
+            if (service) {
+                // In a real implementation, redirect to the actual service
+                showSuccess(`Redirigiendo a ${serviceTitles[service] || service}...`);
+                setTimeout(() => {
+                    goHome();
+                }, 2000);
+            } else {
+                goHome();
+            }
+        }
+        
+        // Go to home function
+        function goHome() {
+            window.location.href = '../index.html';
+        }
+    </script>
+</body>
+</html>

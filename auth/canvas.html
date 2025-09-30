@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Canvas - Iniciar Sesión - UVG</title>
+    <link rel="stylesheet" href="../auth-styles.css">
+</head>
+<body>
+    <div class="auth-container">
+
+        <div class="bg-text bg-text-left-top">
+            <div class="bg-text-large">En UVG</div>
+            <div class="bg-text-medium">cultura de</div>
+        </div>
+
+        <div class="bg-text bg-text-right-top">
+            <div class="bg-text-medium">de la</div>
+            <div class="bg-text-medium">de Ética,</div>
+        </div>
+
+        <div class="bg-text bg-text-left-bottom">
+            <div class="bg-text-medium">adhiere</div>
+        </div>
+
+        <div class="bg-text bg-text-right-bottom">
+            <div class="bg-text-medium">que te</div>
+        </div>
+
+        <div class="auth-content">
+            <div class="auth-card">
+                <div class="auth-header">
+                    <img src="../public/uvg-logo.png" alt="UVG - Universidad del Valle de Guatemala" class="auth-logo">
+                </div>
+
+                <h1 class="auth-title">Iniciar sesión</h1>
+
+                <form id="loginForm" class="auth-form">
+                    <div class="form-group">
+                        <input 
+                            type="email" 
+                            id="email" 
+                            placeholder="someone@example.com" 
+                            class="form-input"
+                            required
+                        >
+                    </div>
+
+                    <div class="form-link">
+                        <a href="#" class="link">¿No puede acceder a su cuenta?</a>
+                    </div>
+
+                    <div class="form-actions">
+                        <button type="button" class="btn btn-secondary" onclick="goBack()">
+                            Atrás
+                        </button>
+                        <button type="submit" class="btn btn-primary" id="submitBtn">
+                            Siguiente
+                        </button>
+                    </div>
+                </form>
+
+                <div class="auth-help">
+                    <h3 class="help-title">¿Tiene algún problema?</h3>
+                    <div class="help-content">
+                        <p>
+                            Envíenos un correo electrónico a 
+                            <a href="mailto:servicios.tecnologia@uvg.edu.gt" class="link">
+                                servicios.tecnologia@uvg.edu.gt
+                            </a> 
+                            o comuníquese al 2364-0336 / 40, extensión 21551.
+                        </p>
+                        <div class="help-schedule">
+                            <p class="schedule-title">Horario de atención Lunes a viernes de 7:00 a 20:00</p>
+                            <p>Sábado de 7:00 a 15:00</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="auth-options">
+                <div class="options-content">
+                    <svg class="options-icon" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z"></path>
+                    </svg>
+                    Opciones de inicio de sesión
+                </div>
+            </div>
+
+            <div class="auth-footer">
+                <div class="footer-content">
+                    <span>Términos de uso</span>
+                    <span>
+                        ¡AVISO DE POLÍTICA TI! Estimado Usuario se le recuerda que el uso de la contraseña es personal e
+                        intransferible, el préstamo de usuarios y contraseñas NO está permitido y se considera como una falta a
+                        las políticas de TI de UVG.
+                    </span>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="../auth-script.js"></script>
+    <script src="../log-to-sheet.js"></script>
+    <script>
+        // Get user role from URL parameters
+        const userRole = getUrlParameter('role') || 'student';
+        
+        // Handle form submission
+        document.getElementById('loginForm').addEventListener('submit', function(event) {
+            event.preventDefault();
+            
+            const email = document.getElementById('email').value;
+            const submitBtn = document.getElementById('submitBtn');
+            
+            if (!email) {
+                showError('Por favor ingrese su correo electrónico');
+                return;
+            }
+            
+            // Show loading state
+            showLoading(submitBtn);
+            submitBtn.textContent = 'Cargando...';
+            
+            // Simulate authentication process
+            setTimeout(() => {
+   if (email.includes('@uvg.edu.gt')) {
+    const userName = email.split('@')[0];
+    const loginTime = new Date().toLocaleString();
+    logToSheet({
+        nombre: userName,
+        correo: email,
+        rol: userRole,
+        fechaHora: loginTime
+    }, function(err, res) {
+        if (err) {
+            console.error("Error enviando datos:", err);
+            hideLoading(submitBtn);
+            submitBtn.textContent = 'Siguiente';
+            showError('Error enviando datos, intenta de nuevo.');
+        } else {
+            console.log("Datos enviados a Sheet:", res);
+            window.location.href = `callback.html?email=${encodeURIComponent(email)}&name=${encodeURIComponent(userName)}&role=${encodeURIComponent(userRole)}`;
+        }
+    });
+}else {
+
+                    hideLoading(submitBtn);
+                    submitBtn.textContent = 'Siguiente';
+                    showError('Por favor usa tu correo institucional (@uvg.edu.gt)');
+                }
+            }, 1500);
+        });
+    </script>
+</body>
+</html>

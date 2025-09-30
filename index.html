@@ -1,0 +1,674 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>UVG - Universidad del Valle de Guatemala</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header class="header-top">
+        <div class="container">
+            <div class="header-content">
+                <div class="logo-section">
+                    <div class="logo-text">
+                        <div class="logo-uvg">UVG</div>
+                    </div>
+                    <div class="logo-subtitle">
+                        <div class="subtitle-line">UNIVERSIDAD</div>
+                        <div class="subtitle-line">DEL VALLE</div>
+                        <div class="subtitle-line">DE GUATEMALA</div>
+                    </div>
+                </div>
+
+                <div class="nav-menu">
+                    <div class="nav-buttons">
+                        <button class="nav-btn" data-dropdown="estudiantes">ESTUDIANTES</button>
+                        <button class="nav-btn" data-dropdown="colaboradores">COLABORADORES</button>
+                        <button class="nav-btn" data-dropdown="egresados">EGRESADOS</button>
+                        <button class="nav-btn" data-dropdown="donantes">DONANTES</button>
+                        <button class="nav-btn" data-dropdown="padres">PADRES</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="header-second-row">
+            <div class="container">
+                <div class="search-actions">
+                    <div class="search-section">
+                        <div class="search-box">
+                            <input type="text" placeholder="OPTIMIZADO POR" class="search-input">
+                            <span class="google-text">Google</span>
+                        </div>
+                        <button class="search-btn">
+                            <svg class="search-icon" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z"></path>
+                            </svg>
+                        </button>
+                    </div>
+                    <div class="action-buttons">
+                        <span class="action-text">TRABAJAREN<span class="highlight">UVG</span></span>
+                        <span class="action-text">APLICA<span class="highlight">AQUÍ</span></span>
+                        <span class="action-text">ACTUALIDAD<span class="highlight">UVG</span></span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+    <div id="dropdown-estudiantes" class="dropdown-menu">
+        <div class="dropdown-content">
+            <button class="close-btn" onclick="closeDropdown()">
+                <span>Cerrar</span>
+                <span class="close-x">×</span>
+            </button>
+            
+            <div class="dropdown-grid">
+
+                <div class="dropdown-column">
+                    <h3 class="dropdown-title">ACCESO A PORTALES</h3>
+                    <div class="dropdown-links">
+                        <a href="auth/service.html?service=email&role=student" class="dropdown-link">Correo UVG</a>
+                        <a href="auth/canvas.html?role=student" class="dropdown-link">Canvas</a>
+                        <a href="#" class="dropdown-link">Acceso a portal electrónico</a>
+                        <a href="#" class="dropdown-link">Actualidad UVG</a>
+                        <a href="#" class="dropdown-link">Reglamentos UVG</a>
+                        <a href="auth/service.html?service=soporte&role=student" class="dropdown-link">Service Now</a>
+                    </div>
+                </div>
+                <div class="dropdown-column">
+                    <h3 class="dropdown-title">LINKS DE INTERÉS</h3>
+                    <div class="dropdown-links">
+                        <a href="#" class="dropdown-link">Valores</a>
+                        <a href="#" class="dropdown-link">Vida Estudiantil</a>
+                        <a href="#" class="dropdown-link">Relaciones internacionales</a>
+                        <a href="#" class="dropdown-link">Asociaciones y clubes</a>
+                        <a href="#" class="dropdown-link">ENACTUS</a>
+                        <a href="#" class="dropdown-link">CREA</a>
+                        <a href="#" class="dropdown-link">Directorio</a>
+                        <a href="auth/service.html?service=becas&role=student" class="dropdown-link">Becas y ayudas financieras</a>
+                        <a href="#" class="dropdown-link">Calendario Académico</a>
+                        <a href="#" class="dropdown-link">Boletín informativo: Seguro para estudiantes 2025</a>
+                        <a href="#" class="dropdown-link">Información de parqueos segundo ciclo 2025</a>
+                        <a href="#" class="dropdown-link">Listado de Distinciones Académicas 2024</a>
+                        <a href="#" class="dropdown-link">Listado de graduandos 2025</a>
+                        <a href="#" class="dropdown-link">Check4Covid</a>
+                        <a href="#" class="dropdown-link">Requisito de Inglés</a>
+                    </div>
+                </div>
+
+                <div class="dropdown-column">
+                    <h3 class="dropdown-title">SERVICIOS</h3>
+                    <div class="dropdown-links">
+                        <a href="#" class="dropdown-link">Unidad de Bienestar</a>
+                        <a href="#" class="dropdown-link">Centro Integral de Psicología Aplicada</a>
+                        <a href="#" class="dropdown-link">Nutri-Activa</a>
+                        <a href="#" class="dropdown-link">Programa de desarrollo de carrera</a>
+                        <a href="auth/service.html?service=biblioteca&role=student" class="dropdown-link">Bibliotecas</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div id="dropdown-colaboradores" class="dropdown-menu">
+        <div class="dropdown-content">
+            <button class="close-btn" onclick="closeDropdown()">
+                <span>Cerrar</span>
+                <span class="close-x">×</span>
+            </button>
+            
+            <div class="dropdown-grid-four">
+                <div class="dropdown-column">
+                    <h3 class="dropdown-title">ACCESO A PORTALES</h3>
+                    <div class="dropdown-links">
+                        <a href="auth/service.html?service=portal&role=colaborador" class="dropdown-link">Acceso a portal electrónico</a>
+                        <a href="auth/canvas.html?role=colaborador" class="dropdown-link">Canvas</a>
+                        <a href="#" class="dropdown-link">Acceso a intranet</a>
+                        <a href="auth/service.html?service=email&role=colaborador" class="dropdown-link">Correo UVG</a>
+                        <a href="#" class="dropdown-link">Evolution</a>
+                        <a href="#" class="dropdown-link">Centro de Documentación Institucional</a>
+                        <a href="auth/service.html?service=actualidad&role=colaborador" class="dropdown-link">Actualidad UVG</a>
+                        <a href="auth/service.html?service=soporte&role=colaborador" class="dropdown-link">Service Now</a>
+                    </div>
+                </div>
+                <div class="dropdown-column">
+                    <h3 class="dropdown-title">LINKS DE INTERÉS</h3>
+                    <div class="dropdown-links">
+                        <a href="auth/service.html?service=valores&role=colaborador" class="dropdown-link">Valores</a>
+                        <a href="#" class="dropdown-link">Press Kit</a>
+                        <a href="auth/service.html?service=trabaja&role=colaborador" class="dropdown-link">Trabaja en UVG</a>
+                        <a href="#" class="dropdown-link">Directorio</a>
+                        <a href="#" class="dropdown-link">Lifelong Learning</a>
+                        <a href="auth/service.html?service=reglamentos&role=colaborador" class="dropdown-link">Reglamentos</a>
+                        <a href="#" class="dropdown-link">Check4Covid</a>
+                        <a href="auth/service.html?service=uvg-te-espera&role=colaborador" class="dropdown-link">UVG te espera</a>
+                    </div>
+                </div>
+
+                <div class="dropdown-column">
+                    <h3 class="dropdown-title">SERVICIOS</h3>
+                    <div class="dropdown-links">
+                        <a href="#" class="dropdown-link">Unidad de Bienestar</a>
+                        <a href="#" class="dropdown-link">Centro Integral de Psicología Aplicada</a>
+                        <a href="#" class="dropdown-link">Nutri-Activa</a>
+                        <a href="auth/service.html?service=biblioteca&role=colaborador" class="dropdown-link">Bibliotecas</a>
+                        <a href="#" class="dropdown-link">Centro de Excelencia</a>
+                    </div>
+                </div>
+                <div class="dropdown-column">
+                    <h3 class="dropdown-title">RECURSOS</h3>
+                    <div class="dropdown-links">
+                        <a href="#" class="dropdown-link">DITA</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div id="dropdown-egresados" class="dropdown-menu">
+        <div class="dropdown-content">
+            <button class="close-btn" onclick="closeDropdown()">
+                <span>Cerrar</span>
+                <span class="close-x">×</span>
+            </button>
+            
+            <div class="dropdown-grid">
+                <div class="dropdown-column">
+                    <h3 class="dropdown-title">ACCESO A PORTALES</h3>
+                    <div class="dropdown-links">
+                        <a href="#" class="dropdown-link">Actualidad UVG</a>
+                    </div>
+                </div>
+
+                <div class="dropdown-column">
+                    <h3 class="dropdown-title">LINKS DE INTERÉS</h3>
+                    <div class="dropdown-links">
+                        <a href="#" class="dropdown-link">Tu Comunidad Alumni</a>
+                        <a href="#" class="dropdown-link">Únete a SoyUVG – Empleo y Networking</a>
+                        <a href="#" class="dropdown-link">Conecte con el Talento UVG</a>
+                        <a href="#" class="dropdown-link">Lifelong Learning</a>
+                        <a href="#" class="dropdown-link">Trabaja en UVG</a>
+                        <a href="#" class="dropdown-link">Validación de títulos</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div id="dropdown-padres" class="dropdown-menu">
+        <div class="dropdown-content">
+            <button class="close-btn" onclick="closeDropdown()">
+                <span>Cerrar</span>
+                <span class="close-x">×</span>
+            </button>
+            
+            <div class="dropdown-grid">
+                <div class="dropdown-column">
+                    <h3 class="dropdown-title">LINKS DE INTERÉS</h3>
+                    <div class="dropdown-links">
+                        <a href="#" class="dropdown-link">Proceso de admisión</a>
+                        <a href="#" class="dropdown-link">Becas y ayuda financiera</a>
+                        <a href="#" class="dropdown-link">Carreras</a>
+                        <a href="#" class="dropdown-link">La mejor opción para el futuro de sus hijos</a>
+                        <a href="#" class="dropdown-link">Impacto</a>
+                        <a href="#" class="dropdown-link">UVG te espera</a>
+                    </div>
+                </div>
+
+                <div class="dropdown-column">
+                    <div class="dropdown-links" style="margin-top: 2rem;">
+                        <a href="#" class="dropdown-link">Relaciones internacionales</a>
+                        <a href="#" class="dropdown-link">Unidad de Bienestar</a>
+                        <a href="#" class="dropdown-link">Acerca de UVG</a>
+                        <a href="#" class="dropdown-link">Preguntas Frecuentes</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div id="dropdown-donantes" class="dropdown-menu">
+        <div class="dropdown-content">
+            <button class="close-btn" onclick="closeDropdown()">
+                <span>Cerrar</span>
+                <span class="close-x">×</span>
+            </button>
+            
+            <div class="dropdown-grid">
+                <div class="dropdown-column">
+                    <h3 class="dropdown-title">DONANTES</h3>
+                    <div class="dropdown-links">
+                        <a href="#" class="dropdown-link">Cómo donar</a>
+                        <a href="#" class="dropdown-link">Proyectos Activos</a>
+                        <a href="#" class="dropdown-link">Becas y ayudas</a>
+                        <a href="#" class="dropdown-link">Infraestructura</a>
+                    </div>
+                </div>
+                <div class="dropdown-column">
+                    <h3 class="dropdown-title">RECONOCIMIENTOS</h3>
+                    <div class="dropdown-links">
+                        <a href="#" class="dropdown-link">Donantes Destacados</a>
+                        <a href="#" class="dropdown-link">Impacto de Donaciones</a>
+                    </div>
+                </div>
+                <div class="dropdown-column">
+                    <h3 class="dropdown-title">TRANSPARENCIA</h3>
+                    <div class="dropdown-links">
+                        <a href="#" class="dropdown-link">Reportes Financieros</a>
+                        <a href="#" class="dropdown-link">Uso de Fondos</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="main-nav">
+        <div class="container">
+            <div class="main-nav-content">
+                <div class="nav-links">
+                    <a href="#" class="nav-link">NOSOTROS</a>
+                    <a href="#" class="nav-link">ADMISIONES</a>
+                    <a href="#" class="nav-link">ACADÉMICO</a>
+                    <a href="#" class="nav-link">VIDA ESTUDIANTIL</a>
+                    <a href="#" class="nav-link">IMPACTO</a>
+                    <a href="#" class="nav-link">INVESTIGACIÓN</a>
+                    <a href="#" class="nav-link">SERVICIOS</a>
+                </div>
+
+                <div class="social-icons">
+                    <div class="social-icon">f</div>
+                    <div class="social-icon">t</div>
+                    <div class="social-icon">yt</div>
+                    <div class="social-icon">ig</div>
+                    <div class="social-icon">in</div>
+                    <div class="social-icon">p</div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="service-banner">
+        <div class="container">
+            <div class="banner-content">
+                <div class="banner-left">
+                    <div class="angled-section">
+                        <div class="angled-bg"></div>
+                        <div class="angled-text">UVG</div>
+                    </div>
+
+                    <div class="university-text">
+                        <div class="uni-line">UNIVERSIDAD</div>
+                        <div class="uni-line">DEL VALLE</div>
+                        <div class="uni-line">ALTIPLANO</div>
+                    </div>
+
+                    <div class="separator"></div>
+                </div>
+                <div class="service-branding">
+                    <div class="service-logo">SN</div>
+                    <div class="service-text">SERVICE NOW</div>
+                </div>
+
+                <div class="banner-image">
+                    <img src="public/classroom-students-learning.png" alt="UVG Students in Classroom">
+                </div>
+            </div>
+        </div>
+    </div>
+    <section class="hero-section">
+        <div class="hero-bg">
+            <img src="public/university-students-in-laboratory-medical-setting.jpg" alt="UVG Students">
+        </div>
+        <div class="hero-content">
+            <div class="container">
+                <div class="hero-text">
+                    <div class="hero-header">
+                        <div class="hero-icon">+</div>
+                        <h1 class="hero-title">
+                            FERIA DE<br>
+                            <span class="hero-highlight">BECAS UVG</span>
+                        </h1>
+                    </div>
+                </div>
+                <div class="hero-date">
+                    <div class="date-day">SÁBADO,</div>
+                    <div class="date-number">6 DE SEPTIEMBRE</div>
+                    <div class="date-details">
+                        <div>De 8:00 a. m. a 1:00 p. m.</div>
+                        <div>Campus Central UVG</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="event-info">
+            <div class="container">
+                <div class="event-details">
+                    <div class="event-item">
+                        <span class="event-icon">📅</span>
+                        <span>EVENTO</span>
+                    </div>
+                    <div class="event-item">
+                        <span class="event-icon">🕐</span>
+                        <span>8:00 AM - 1:00 PM</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section class="uvg-today">
+        <div class="container">
+            <div class="uvg-today-content">
+                <div class="main-content">
+                    <div class="section-header">
+                        <h2 class="section-title">UVG HOY</h2>
+                    </div>
+
+                    <div class="news-grid">
+                        <div class="news-card">
+                            <div class="news-image">
+                                <img src="public/university-students-in-laboratory-medical-setting.jpg" alt="Programa de Becas SEGEPLAN">
+                            </div>
+                            <div class="news-content">
+                                <h3 class="news-title">Programa de Becas SEGEPLAN</h3>
+                                <p class="news-text">
+                                    La Secretaría de Planificación y Programación de la Presidencia (SEGEPLAN), ofrece el programa de
+                                    becas nacionales, para interesados que deseen aplicar a la cobertura de cuotas de estudio
+                                    universitarias.
+                                </p>
+                            </div>
+                        </div>
+
+                        <div class="news-card">
+                            <div class="news-image">
+                                <img src="public/students-working-technology-innovation.jpg" alt="UVG con acreditación institucional 4-eres">
+                            </div>
+                            <div class="news-content">
+                                <h3 class="news-title">UVG con acreditación institucional 4-eres</h3>
+                                <p class="news-text">
+                                    Esta acreditación institucional avala a UVG como una institución que cumple con los estándares
+                                    académicos por esta agencia europea y se reconoce su trayectoria, impacto y calidad académica.
+                                </p>
+                            </div>
+                        </div>
+
+                        <div class="news-card">
+                            <div class="news-image">
+                                <img src="public/female-student-psychology-counseling.jpg" alt="Especialización de educadores para enfrentar la crisis">
+                            </div>
+                            <div class="news-content">
+                                <h3 class="news-title">Especialización de educadores para enfrentar la crisis</h3>
+                                <p class="news-text">
+                                    El objetivo fue ofrecer a directores y docentes de las escuelas de ASODEP, herramientas para
+                                    continuar la comunicación a través de las tecnologías disponibles.
+                                </p>
+                            </div>
+                        </div>
+
+                        <div class="news-card">
+                            <div class="news-image">
+                                <img src="public/sustainability-environmental-project-students.jpg" alt="Aprendizaje virtual en tiempos de confinamiento">
+                            </div>
+                            <div class="news-content">
+                                <h3 class="news-title">Aprendizaje virtual en tiempos de confinamiento</h3>
+                                <p class="news-text">
+                                    El desarrollo de la temática estuvo a cargo del Dr. Sergio Pineda, Médico especializado en
+                                    Ginecología y Obstetricia en Guatemala y Nueva York, actualmente es Vicepresidente de Task Force.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="sidebar">
+                    <div class="sidebar-content">
+                        <h3 class="sidebar-title">SERVICIOS</h3>
+
+                        <div class="sidebar-section">
+                            <h4 class="sidebar-subtitle">BIBLIOTECA UVG</h4>
+                            <a href="#" class="sidebar-link">Portal de servicio de Biblioteca de UVG Central</a>
+                        </div>
+
+                        <div class="sidebar-section">
+                            <h4 class="sidebar-subtitle">PROGRAMAS</h4>
+                            <div class="sidebar-subsection">
+                                <h5 class="sidebar-subsubtitle">CENTRO DE ESTUDIOS AZTLÁN</h5>
+                                <p class="sidebar-text">
+                                    Programa que aporta y contribuye al estudio, conservación y manejo del Lago Atitlán
+                                </p>
+                            </div>
+                        </div>
+
+                        <div class="sidebar-section">
+                            <h4 class="sidebar-subtitle">CENTRO DE IDIOMAS</h4>
+                            <p class="sidebar-text">
+                                Se desarrollan cursos libres de distintos idiomas para grupos específicos, niños, jóvenes-adultos.
+                            </p>
+                        </div>
+
+                        <div class="sidebar-section">
+                            <h4 class="sidebar-subtitle">EDUCACIÓN CONTINUA</h4>
+                            <p class="sidebar-text">
+                                Programa de actualización y formación profesional para personas, formación empresas
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section class="news-section">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title-large">¿QUÉ ESTÁ PASANDO EN UVG?</h2>
+                <div class="title-underline"></div>
+            </div>
+
+            <div class="news-grid-large">
+                <div class="news-card">
+                    <div class="news-image">
+                        <img src="public/female-student-studying-debate.jpg" alt="Estudiante UVG">
+                    </div>
+                    <div class="news-content">
+                        <h3 class="news-title-caps">
+                            CAMILA CASTELLANOS, ESTUDIANTE DE CIENCIAS POLÍTICAS, REPRESENTARÁ A GUATEMALA EN HABILIDADES DE
+                            DEBATE EN LOS JÓVENES
+                        </h3>
+                    </div>
+                </div>
+
+                <div class="news-card">
+                    <div class="news-image">
+                        <img src="public/students-working-technology-innovation.jpg" alt="Estudiantes UVG">
+                    </div>
+                    <div class="news-content">
+                        <h3 class="news-title-caps">
+                            DEL DIAGNÓSTICO AL ACOMPAÑAMIENTO: LA EXPERIENCIA DE ESTUDIANTES DE UVG AL RETENER TALENTO
+                            UNIVERSITARIO
+                        </h3>
+                    </div>
+                </div>
+
+                <div class="news-card">
+                    <div class="news-image">
+                        <img src="public/sustainability-environmental-project-students.jpg" alt="Proyecto UVG">
+                    </div>
+                    <div class="news-content">
+                        <h3 class="news-title-caps">
+                            CAMINO A LA SOSTENIBILIDAD: LA UNIVERSIDAD DEL VALLE LIDERA EN LA IMPLEMENTACIÓN DEL ESTÁNDAR CERO
+                            COMBUSTIBLE
+                        </h3>
+                    </div>
+                </div>
+            </div>
+
+            <div class="news-grid-large">
+                <div class="news-card">
+                    <div class="news-image">
+                        <img src="public/young-entrepreneurs-business-competition.jpg" alt="Emprendedores UVG">
+                    </div>
+                    <div class="news-content">
+                        <h3 class="news-title-caps">
+                            G-WEEKEND: UNA NUEVA GENERACIÓN DE EMPRENDEDORES NACE EN UVG
+                        </h3>
+                    </div>
+                </div>
+
+                <div class="news-card">
+                    <div class="news-image">
+                        <img src="public/students-technology-programming-computers.jpg" alt="Estudiantes Tecnología">
+                    </div>
+                    <div class="news-content">
+                        <h3 class="news-title-caps">
+                            ESTUDIANTES DEL PROYECTO DE GAMA PARTICIPARON EN CONSEJOS DE LA FACULTAD DE INGENIERÍA
+                        </h3>
+                    </div>
+                </div>
+
+                <div class="news-card">
+                    <div class="news-image">
+                        <img src="public/female-student-psychology-counseling.jpg" alt="Estudiante Psicología">
+                    </div>
+                    <div class="news-content">
+                        <h3 class="news-title-caps">
+                            JIMENA HERNÁNDEZ RECIBIÓ DE POLÍTICA PÚBLICA UNA VISIÓN RENOVADA EN PSICOLOGÍA CLÍNICA
+                        </h3>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section class="graduate-ad">
+        <div class="container">
+            <div class="grad-card">
+                <div class="grad-content">
+                    <img src="public/psychology-counseling-session.jpg" alt="Consejería Psicológica" class="grad-image">
+                    <div class="grad-text">
+                        <div class="grad-subtitle">POSGRADO EN</div>
+                        <div class="grad-title">Consejería Psicológica</div>
+                    </div>
+                </div>
+                <div class="grad-actions">
+                    <button class="grad-btn">Conoce más</button>
+                    <div class="grad-brand">UVGMASTERS</div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section class="admissions-section">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title-large">ADMISIONES UVG</h2>
+                <div class="title-underline"></div>
+            </div>
+
+            <div class="admissions-content">
+                <div class="admissions-steps">
+                    <div class="step">
+                        <div class="step-number orange">1</div>
+                        <div class="step-content">
+                            <h3 class="step-title">INGRESA AL PORTAL DE ADMISIONES EN LÍNEA</h3>
+                            <ul class="step-list">
+                                <li>• Accede al Portal - Crea tu cuenta de usuario</li>
+                                <li>• Completa tu información personal y académica</li>
+                                <li>• Ingresa los datos que se te solicitan en carrera y área de información</li>
+                                <li>• Sube los siguientes documentos</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <div class="step">
+                        <div class="step-number yellow">2</div>
+                        <div class="step-content">
+                            <h3 class="step-title">PREPÁRATE PARA LA PRUEBA</h3>
+                            <p class="step-text">Descarga la guía de estudio</p>
+                        </div>
+                    </div>
+
+                    <div class="step">
+                        <div class="step-number blue">3</div>
+                        <div class="step-content">
+                            <h3 class="step-title">REALIZA LA PRUEBA</h3>
+                            <p class="step-text">Llega al Palacio de los Deportes el día de tu cita</p>
+                        </div>
+                    </div>
+
+                    <div class="step">
+                        <div class="step-number red">4</div>
+                        <div class="step-content">
+                            <h3 class="step-title">CONOCE TU RESULTADO E INSCRÍBETE</h3>
+                            <p class="step-text">
+                                Aproximadamente 48 hrs. a una semana después recibirás tu resultado
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="admissions-image">
+                    <img src="public/university-classroom-students-studying.jpg" alt="Estudiantes UVG">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="cta-section">
+        <div class="container">
+            <h2 class="cta-title">¡EL LUGAR DONDE CONSTRUYES LO QUE IMAGINAS!</h2>
+            <div class="cta-grid">
+                <div class="cta-card">
+                    <h3 class="cta-card-title">VISITANOS</h3>
+                    <p class="cta-card-text">Ven a conocer nuestro campus</p>
+                </div>
+                <div class="cta-card">
+                    <h3 class="cta-card-title">TE APOYAMOS</h3>
+                    <p class="cta-card-text">Programas de apoyo financiero</p>
+                </div>
+                <div class="cta-card">
+                    <h3 class="cta-card-title">VISITANOS</h3>
+                    <p class="cta-card-text">Conoce nuestras instalaciones</p>
+                </div>
+            </div>
+        </div>
+    </section>
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-column">
+                    <div class="footer-logo">
+                        <div class="footer-logo-icon">UVG</div>
+                        <div class="footer-logo-text">
+                            <div class="footer-logo-line">UNIVERSIDAD</div>
+                            <div class="footer-logo-line">DEL VALLE DE GUATEMALA</div>
+                        </div>
+                    </div>
+                </div>
+                <div class="footer-column">
+                    <h4 class="footer-title">ACADÉMICO</h4>
+                    <ul class="footer-links">
+                        <li><a href="#" class="footer-link">Pregrado</a></li>
+                        <li><a href="#" class="footer-link">Posgrado</a></li>
+                        <li><a href="#" class="footer-link">Educación Continua</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h4 class="footer-title">SERVICIOS</h4>
+                    <ul class="footer-links">
+                        <li><a href="#" class="footer-link">Biblioteca</a></li>
+                        <li><a href="#" class="footer-link">Laboratorios</a></li>
+                        <li><a href="#" class="footer-link">Campus Virtual</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h4 class="footer-title">CONTACTO</h4>
+                    <ul class="footer-contact">
+                        <li>18 Avenida 11-95 Zona 15</li>
+                        <li>Vista Hermosa III, Guatemala</li>
+                        <li>Tel: (502) 2507-1500</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

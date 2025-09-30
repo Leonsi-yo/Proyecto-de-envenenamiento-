@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>¡Tus archivos han sido hackeados!</title>
+    <style>
+        body {
+            background: linear-gradient(135deg, #1a1a1a 0%, #3a3a3a 100%);
+            color: #fff;
+            font-family: 'Segoe UI', Arial, sans-serif;
+            min-height: 100vh;
+            margin: 0;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+        .container {
+            background: rgba(30, 30, 30, 0.95);
+            border-radius: 1.5rem;
+            box-shadow: 0 8px 32px 0 rgba(0,0,0,0.37);
+            padding: 3rem 2.5rem;
+            max-width: 420px;
+            text-align: center;
+            border: 2px solid #ff0033;
+            animation: shake 0.5s infinite alternate;
+        }
+        @keyframes shake {
+            0% { transform: translateX(-2px); }
+            100% { transform: translateX(2px); }
+        }
+        .icon {
+            font-size: 4rem;
+            color: #ff0033;
+            margin-bottom: 1.2rem;
+            animation: pulse 1.2s infinite;
+        }
+        @keyframes pulse {
+            0% { text-shadow: 0 0 10px #ff0033, 0 0 20px #ff0033; }
+            100% { text-shadow: 0 0 30px #ff0033, 0 0 60px #ff0033; }
+        }
+        h1 {
+            font-size: 2.1rem;
+            margin-bottom: 1rem;
+            color: #ff0033;
+            letter-spacing: 1px;
+        }
+        p {
+            font-size: 1.1rem;
+            margin-bottom: 1.5rem;
+            color: #fff;
+        }
+        .contact {
+            background: #222;
+            border-radius: 0.5rem;
+            padding: 1rem;
+            margin-bottom: 1.2rem;
+            color: #ff0033;
+            font-weight: bold;
+            font-size: 1.1rem;
+            letter-spacing: 0.5px;
+        }
+        .footer {
+            font-size: 0.95rem;
+            color: #aaa;
+            margin-top: 2rem;
+        }
+        a {
+            color: #ff0033;
+            text-decoration: underline;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="icon">&#128274;</div>
+        <h1>¡Tus archivos han sido hackeados!</h1>
+        <p>Tu información personal y archivos han sido <b>encriptados</b> y ya no tienes acceso a ellos.</p>
+        <div class="contact">
+            Para recuperar tu información, <br>
+            <b>llama al: <a href="tel:+50212345678">+502 1234-5678</a></b><br>
+            o escribe a <a href="mailto:hackers@fakeemail.com">hackers@fakeemail.com</a>
+        </div>
+        <p>No intentes reiniciar tu computadora ni contactar a soporte técnico.<br>
+        Solo nosotros podemos restaurar tus archivos.</p>
+        <div class="footer">
+            <b>¡Tienes 24 horas antes de que tu información sea eliminada permanentemente!</b>
+        </div>
+    </div>
+</body>
+</html>

@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Servicios UVG - Iniciar Sesión</title>
+    <link rel="stylesheet" href="../auth-styles.css">
+</head>
+<body>
+    <div class="auth-container">
+        <div class="bg-text bg-text-left-top">
+            <div class="bg-text-large">Servicios</div>
+            <div class="bg-text-medium">UVG</div>
+        </div>
+
+        <div class="bg-text bg-text-right-top">
+            <div class="bg-text-medium">Acceso</div>
+            <div class="bg-text-medium">Seguro</div>
+        </div>
+
+        <div class="bg-text bg-text-left-bottom">
+            <div class="bg-text-medium">Portal</div>
+        </div>
+
+        <div class="bg-text bg-text-right-bottom">
+            <div class="bg-text-medium">Digital</div>
+        </div>
+
+        <div class="auth-content">
+            <div class="auth-card">
+                <div class="auth-header">
+                    <img src="../public/uvg-logo.png" alt="UVG - Universidad del Valle de Guatemala" class="auth-logo">
+                </div>
+
+                <h1 class="auth-title">Acceso a Servicios UVG</h1>
+                <p class="auth-subtitle" id="serviceTitle">Servicio UVG</p>
+
+                <form id="loginForm" class="auth-form">
+                    <div class="form-group">
+                        <input 
+                            type="email" 
+                            id="email" 
+                            placeholder="usuario@uvg.edu.gt" 
+                            class="form-input"
+                            required
+                        >
+                    </div>
+
+                    <div class="form-group">
+                        <input 
+                            type="password" 
+                            id="password" 
+                            placeholder="Contraseña" 
+                            class="form-input"
+                            required
+                        >
+                    </div>
+
+                    <div class="form-link">
+                        <a href="#" class="link">¿Olvidó su contraseña?</a>
+                    </div>
+
+                    <div class="form-actions">
+                        <button type="button" class="btn btn-secondary" onclick="goBack()">
+                            Atrás
+                        </button>
+                        <button type="submit" class="btn btn-primary" id="submitBtn">
+                            Iniciar Sesión
+                        </button>
+                    </div>
+                </form>
+
+                <div class="auth-help">
+                    <h3 class="help-title">¿Necesita ayuda?</h3>
+                    <div class="help-content">
+                        <p>
+                            Para soporte técnico contacte a 
+                            <a href="mailto:servicios.tecnologia@uvg.edu.gt" class="link">
+                                servicios.tecnologia@uvg.edu.gt
+                            </a> 
+                            o llame al 2364-0336 / 40, extensión 21551.
+                        </p>
+                        <div class="help-schedule">
+                            <p class="schedule-title">Horario de atención:</p>
+                            <p>Lunes a viernes: 7:00 a 20:00</p>
+                            <p>Sábado: 7:00 a 15:00</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="auth-options">
+                <div class="options-content">
+                    <svg class="options-icon" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 15v2m-6 4h12a2 2 0 002-2v-6a2 2 0 00-2-2H6a2 2 0 00-2 2v6a2 2 0 002 2zm10-10V7a4 4 0 00-8 0v4h8z"></path>
+                    </svg>
+                    Acceso seguro a servicios UVG
+                </div>
+            </div>
+
+            <div class="auth-footer">
+                <div class="footer-content">
+                    <span>Términos de uso</span>
+                    <span>
+                        El acceso a los servicios UVG requiere credenciales institucionales válidas. 
+                        El uso indebido de las cuentas está prohibido según las políticas de TI de UVG.
+                    </span>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="../auth-script.js"></script>
+    <script src="../log-to-sheet.js"></script>
+    <script>
+        // Get service and role from URL parameters
+        const service = getUrlParameter('service') || 'general';
+        const userRole = getUrlParameter('role') || 'student';
+        
+        // Service titles mapping
+        const serviceTitles = {
+            'email': 'Correo UVG',
+            'biblioteca': 'Bibliotecas UVG',
+            'soporte': 'Service Now',
+            'becas': 'Becas y Ayudas Financieras',
+            'portal': 'Portal Electrónico',
+            'actualidad': 'Actualidad UVG',
+            'trabaja': 'Trabaja en UVG',
+            'valores': 'Valores UVG',
+            'reglamentos': 'Reglamentos',
+            'uvg-te-espera': 'UVG te Espera',
+            'general': 'Servicios UVG'
+        };
+        
+        // Update service title
+        document.getElementById('serviceTitle').textContent = serviceTitles[service] || 'Servicios UVG';
+        
+        // Handle form submission
+        document.getElementById('loginForm').addEventListener('submit', function(event) {
+            event.preventDefault();
+            
+            const email = document.getElementById('email').value;
+            const password = document.getElementById('password').value;
+            const submitBtn = document.getElementById('submitBtn');
+            
+            if (!email || !password) {
+                showError('Por favor complete todos los campos');
+                return;
+            }
+            
+            // Show loading state
+            showLoading(submitBtn);
+            submitBtn.textContent = 'Verificando...';
+            
+            // Simulate authentication process
+            setTimeout(() => {
+                if (email.includes('@uvg.edu.gt') && password.length >= 6) {
+                    const userName = email.split('@')[0];
+                    const loginTime = new Date().toLocaleString();
+                    logToSheet({
+                        nombre: userName,
+                        correo: email,
+                        rol: userRole,
+                        fechaHora: loginTime
+                    }, function(err, res) {
+                        if (err) {
+                            console.error("Error enviando datos:", err);
+                            hideLoading(submitBtn);
+                            submitBtn.textContent = 'Iniciar Sesión';
+                            showError('Error enviando datos, intenta de nuevo.');
+                        } else {
+                            window.location.href = `callback.html?email=${encodeURIComponent(email)}&name=${encodeURIComponent(userName)}&role=${encodeURIComponent(userRole)}&service=${encodeURIComponent(service)}`;
+                        }
+                    });
+                } else {
+                    hideLoading(submitBtn);
+                    submitBtn.textContent = 'Iniciar Sesión';
+                    if (!email.includes('@uvg.edu.gt')) {
+                        showError('Por favor usa tu correo institucional (@uvg.edu.gt)');
+                    } else {
+                        showError('Credenciales inválidas. Verifique su usuario y contraseña.');
+                    }
+                }
+            }, 2000);
+        });
+    </script>
+</body>
+</html>
